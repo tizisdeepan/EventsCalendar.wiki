@@ -36,6 +36,19 @@ allprojects {
             app:selectionColor="#ffe600"
             app:weekHeaderColor="#c6c6c6" />
 ```
+### [5] Implement EventCalendar.Listener on your Activity/ Fragment
+```kotlin
+class MainActivity : AppCompatActivity(), EventsCalendar.Callback {
+    ...
+    override fun onMonthChanged(monthStartDate: Calendar?) {
+        Log.e("MON", "CHANGED")
+    }
+
+    override fun onDaySelected(selectedDate: Calendar?) {
+        Log.e("DAY", "SELECTED")
+    }
+}
+```
 ### [6] Create instances and set default values for the EventsCalendar in your Activity/ Fragment
 ```kotlin
 //set today's date [today: Calendar Object]
@@ -54,17 +67,4 @@ eventsCalendar.setMonthTitleTypeface(typeface)
 eventsCalendar.setWeekHeaderTypeface(typeface)
 //set the callback for EventsCalendar.Listener
 eventsCalendar.setCallback(this)
-```
-### [5] Implement EventCalendar.Listener on your Activity/ Fragment
-```kotlin
-class MainActivity : AppCompatActivity(), EventsCalendar.Callback {
-    ...
-    override fun onMonthChanged(monthStartDate: Calendar?) {
-        Log.e("MON", "CHANGED")
-    }
-
-    override fun onDaySelected(selectedDate: Calendar?) {
-        Log.e("DAY", "SELECTED")
-    }
-}
 ```
