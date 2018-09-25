@@ -44,15 +44,15 @@ eventsCalendar.setToday(today)
 eventsCalendar.setMonthRange(start, end)
 //set start day of the week as you wish [startday: Int, doReset: Boolean]
 eventsCalendar.setWeekStartDay(Calendar.SUNDAY, false)
-//sets current date and scrolls the calendar to the corresponding month of the selected date [today: Calendar]
+//set current date and scrolls the calendar to the corresponding month of the selected date [today: Calendar]
 eventsCalendar.setCurrentSelectedDate(today)
-//sets font for dates
+//set font for dates
 eventsCalendar.setDatesTypeface(typeface)
-//sets font for title of the calendar
+//set font for title of the calendar
 eventsCalendar.setMonthTitleTypeface(typeface)
-//sets font for week names
+//set font for week names
 eventsCalendar.setWeekHeaderTypeface(typeface)
-//sets the callback for EventsCalendar.Listener
+//set the callback for EventsCalendar.Listener
 eventsCalendar.setCallback(this)
 ```
 ### [5] Implement EventCalendar.Listener on your Activity/ Fragment
