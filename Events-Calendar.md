@@ -36,7 +36,18 @@ allprojects {
             app:selectionColor="#ffe600"
             app:weekHeaderColor="#c6c6c6" />
 ```
-### [4] Implement EventCalendar.Listener on your Activity/ Fragment
+### [6] Create instances and set default values for the EventsCalendar in your Activity/ Fragment
+```kotlin
+    eventsCalendar.setToday(today) //set today's date [today: Calendar Object]
+    eventsCalendar.setMonthRange(start, end) //set starting month [start: Calendar Object] and ending month [end: Calendar Object]
+    eventsCalendar.setWeekStartDay(Calendar.SUNDAY, false) //set start day of the week as you wish [startday: Int, doReset: Boolean]
+    eventsCalendar.setCurrentSelectedDate(today) //sets current date and scrolls the calendar to the corresponding month of the selected date [today: Calendar]
+    eventsCalendar.setDatesTypeface(typeface) //sets font for dates
+    eventsCalendar.setMonthTitleTypeface(typeface) //sets font for title of the calendar
+    eventsCalendar.setWeekHeaderTypeface(typeface) //sets font for week names
+    eventsCalendar.setCallback(this) //sets the callback for EventsCalendar.Listener
+```
+### [5] Implement EventCalendar.Listener on your Activity/ Fragment
 ```kotlin
 class MainActivity : AppCompatActivity(), EventsCalendar.Callback {
     ...
