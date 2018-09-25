@@ -7,3 +7,4 @@
 |app:weekHeaderColor|eventsCalendar.setWeekHeaderColor(color: Int)|Sets text color for the week header labels|
 |app:monthTitleColor|eventsCalendar.setMonthTitleColor(color: Int)|Sets text color for the month title in the calendar view|
 |app:eventDotColor|eventsCalendar.setEventDotColor(color: Int)|Sets color for the event dots marked in the calendar view|
+|app:isBoldTextOnSelectionEnabled|eventsCalendar.setIsBoldTextOnSelectionEnabled(isEnabled: Boolean)|Sets whether the dates should be highlighted or not|
