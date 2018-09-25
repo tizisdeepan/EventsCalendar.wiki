@@ -36,3 +36,16 @@ allprojects {
             app:selectionColor="#ffe600"
             app:weekHeaderColor="#c6c6c6" />
 ```
+### [4] Implement EventCalendar.Listener on your Activity/ Fragment
+```
+class MainActivity : AppCompatActivity(), EventsCalendar.Callback {
+...
+    override fun onMonthChanged(monthStartDate: Calendar?) {
+        Log.e("MON", "CHANGED")
+    }
+
+    override fun onDaySelected(selectedDate: Calendar?) {
+        Log.e("DAY", "SELECTED")
+    }
+}
+```
