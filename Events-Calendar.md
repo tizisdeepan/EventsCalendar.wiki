@@ -5,14 +5,14 @@ Events Calendar is a developer-friendly library that helps you achieve a cool Ca
 
 ## Implementation
 ### [1] In your app module gradle file
-```
+```gradle
 dependencies {
     implementation 'com.github.tizisdeepan:dots:1.0.1'
 }
 ```
 
 ### [2] In your project level gradle file
-```
+```gradle
 allprojects {
     repositories {
         maven { url 'https://jitpack.io' }
@@ -20,7 +20,7 @@ allprojects {
 }
 ```
 ### [3] Use EventsCalendar in your layout.xml
-```
+```xml
 <com.events.calendar.views.EventsCalendar
             android:id="@+id/eventsCalendar"
             android:layout_width="match_parent"
@@ -37,9 +37,9 @@ allprojects {
             app:weekHeaderColor="#c6c6c6" />
 ```
 ### [4] Implement EventCalendar.Listener on your Activity/ Fragment
-```
+```kotlin
 class MainActivity : AppCompatActivity(), EventsCalendar.Callback {
-...
+    ...
     override fun onMonthChanged(monthStartDate: Calendar?) {
         Log.e("MON", "CHANGED")
     }
